@@ -1,9 +1,9 @@
 # Privacy
 
-_In effect from 21 November 2026._
+_In effect from 21 November 2026; the Android app was added on 22 November 2026._
 
 Lodestar is a game for one player. This page says what it does with information about the person playing it:
-in the iPhone app, and in a browser.
+in the iPhone app, in the Android app, and in a browser.
 
 ## Lodestar: Operation Hammerfall, the iPhone app
 
@@ -17,6 +17,23 @@ use the network at all: the whole game is inside the app, and nothing a player d
 - **It asks for no permission**: not the camera, the microphone, location, contacts, photos or notifications.
 
 Because nothing is collected, there is nothing to share, to sell, or to ask to have deleted.
+
+## Lodestar: Operation Hammerfall, the Android app
+
+**The app collects nothing.** It has no accounts, no advertising, no analytics and no tracking, and it cannot use
+the network: it has no leave to, so the phone itself keeps it from sending anything anywhere. The whole game is
+inside the app.
+
+- **Scores and the callsign** a player types after a mission are kept on the phone and nowhere else. They are
+  left out of Android’s backups. Deleting the app deletes them.
+- **Settings** (sound, controls, how the game looks) are kept on the phone in the same way.
+- **Vibration**: the app may make the phone buzz. That is the one thing it may do; Android allows it without
+  asking, and it uses no information about anybody.
+- **It asks for no permission**: not the camera, the microphone, location, contacts, photos or notifications.
+- **Before its release the app is in a test** that people are invited to. Whoever asks to join gives an e-mail
+  address; it is used to send the invitation and for nothing else, is kept by the developer until the test is
+  over, and is not shared or sold. A reply to the invitation takes it off the list. The app itself knows
+  nothing of it.
 
 ## The game in a browser
 
